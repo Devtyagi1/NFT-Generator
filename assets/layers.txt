@@ -1,0 +1,6 @@
+# Drawing order: first is the bottom layer, last is drawn on top.
+Background
+Character
+Clothes
+Eyes
+Accessories
